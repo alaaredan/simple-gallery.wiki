@@ -3,4 +3,4 @@ Data Types
 
 - String
 - Number
--[Date|Date]
+- [Date|Date]
